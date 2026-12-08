@@ -140,6 +140,16 @@ Face reel wale kaam ke liye HyperFrames chahiye. Agar setup mein install nahi hu
 npx skills add heygen-com/hyperframes
 ```
 
+## Sabse aasaan tareeka
+
+Claude mein `Promo Studio` folder kholo aur apni baat seedhi likho. Koi command yaad rakhne ki zaroorat nahi:
+
+```
+Mujhe apni app ka ad banana hai. App ka naam ... hai, ye ... karti hai.
+```
+
+Claude khud folder banayega, bataayega files kahan daalni hain, 2-3 idea dega, script aur kharcha dikhayega, aur aapke "haan" ke baad video bana dega. Neeche ke section 8 aur 9 tabhi chahiye jab khud karna ho.
+
 ## 8. Apni app jodo
 
 Claude mein likho:

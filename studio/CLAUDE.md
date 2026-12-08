@@ -39,7 +39,8 @@ Never invent a missing brand value; use the fallback written in the brand kit an
 ## Commands
 | Command | What it does |
 |---|---|
-| `/studio` | START HERE: say what you want to make; it finds the brand, writes the script, runs the right maker |
+| `/ad` | START HERE for any ad: idea in, finished video out |
+| `/studio` | say what you want to make; it finds the brand, writes the script, runs the right maker |
 | `/generate` | make an image or clip with Gemini inside the spending limit |
 | `/app-promo` | short promo ad for an app: presenter, splash, app screen, circle presenter, end card |
 | `/faceless-explainer` | no-face explainer video from a script and clips |
@@ -59,7 +60,7 @@ Never invent a missing brand value; use the fallback written in the brand kit an
 | `/change-rule`, `/undo-change` | change a rule safely |
 | `/studio-help` | explain anything about the studio |
 
-If the user asks for something without a command, follow the `studio` skill.
+The user does not need any command. An app idea, ad idea, script or "ad / promo / video banao" in plain words: follow the `ad` skill from the start. Other kinds of work without a command: follow the `studio` skill.
 
 ## Always
 - One render at a time. Before a long job, finish the current step cleanly and write progress so the next session can continue if the plan limit is reached.
