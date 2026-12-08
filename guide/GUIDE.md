@@ -43,27 +43,11 @@ Dikhna chahiye: `Homebrew` aur ek number.
 
 ## 2. GitHub se kit laao
 
-Is Mac ko sirf is ek repo ko **padhne** ki chabi milegi. GitHub account ki zaroorat nahi.
-
-Chabi banao:
+GitHub account ya password ki zaroorat nahi. Terminal mein:
 
 ```
-mkdir -p "$HOME/.ssh" && ssh-keygen -t ed25519 -f "$HOME/.ssh/promo_studio" -N "" -C "promo-studio"
+git clone https://github.com/OnkarDureja/promo-studio.git "$HOME/Promo Studio/_engine"
 ```
-
-Public chabi copy karo:
-
-```
-pbcopy < "$HOME/.ssh/promo_studio.pub"
-```
-
-Ye copied line kit dene wale ko bhejo. Wo ise repo mein **Deploy key** banakar jodega (write access band). Uske haan kehne ke baad, agar usne repo ka naam alag diya ho to wahi likhna:
-
-```
-git clone -c core.sshCommand="ssh -i ~/.ssh/promo_studio -o IdentitiesOnly=yes" git@github.com:OnkarDureja/promo-studio.git "$HOME/Promo Studio/_engine"
-```
-
-Pehli baar `Are you sure you want to continue connecting` poochhega, `yes` likho.
 
 Check:
 
@@ -274,8 +258,8 @@ Ye package abhi kisi dusre Mac par install karke nahi dekha gaya. Pehli baar set
 | Dikh raha hai | Karo |
 |---|---|
 | `command not found: brew` | Step 1 ke Next steps wali lines chalao, Terminal dobara kholo |
-| `Permission denied (publickey)` | Deploy key jodi gayi? Step 2 |
-| Clone par `port 22` timeout | office network SSH rok raha hai, doosra network try karo |
+| Clone par `Authentication failed` ya `not found` | repo private ho gaya hai ya link galat hai, kit dene wale se poochho |
+| Clone par timeout | office network GitHub rok raha ho sakta hai, IT se poochho |
 | `command not found: node` | Step 4 dobara chalao |
 | `GROQ_API_KEY missing` ya `SARVAM_API_KEY missing` | Step 5. `=` ke baad key hai? File save hui? |
 | `Sarvam TTS failed: HTTP 401` ya `403` | key galat hai, nayi banao |
