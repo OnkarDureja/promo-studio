@@ -10,7 +10,7 @@
       "voice": "Rahul"
     },
     "en_female": {
-      "voice": "Aanya",
+      "voice": "Aditi",
       "language": "en-IN",
       "model": "rapid-flash",
       "target_language_code": "en-IN"

@@ -107,11 +107,20 @@ export async function synth(text, out, voice, pace) {
   if ((voice.provider || 'yourvoic') === 'sarvam') return sarvam(clean, out, voice, pace);
   const test = process.env.YOURVOIC_BASE;
   const base = test && /^http:\/\/127\.0\.0\.1:\d+$/.test(test) ? test : 'https://yourvoic.com';
-  const res = await fetch(`${base}/api/v1/tts/generate`, {
+  let res;
+  for (let attempt = 1; ; attempt++) {
+  res = await fetch(`${base}/api/v1/tts/generate`, {
     method: 'POST',
     headers: { 'X-API-Key': secret('YOURVOIC_API_KEY'), 'Content-Type': 'application/json' },
     body: JSON.stringify({ text: clean, voice: voice.voice, language: voice.language, model: voice.model, speed: pace || voice.pace || 1.0, output_format: 'wav' }),
   });
+    if (res.status !== 429 || attempt >= 4) break;
+    // Free plans allow only a few requests per minute: wait and try again.
+    const info = await res.json().catch(() => ({}));
+    const wait = Math.min(65, Number(info?.error?.retry_after) || 20);
+    console.log(`YourVoic limit, ${wait}s ruk raha hoon...`);
+    await new Promise((r) => setTimeout(r, test ? 50 : wait * 1000));
+  }
   const type = res.headers.get('content-type') || '';
   if (!res.ok || type.includes('json')) throw new Error(`YourVoic TTS failed: HTTP ${res.status} ${(await res.text()).slice(0, 500)}`);
   const tmp = `${out}.download`;
