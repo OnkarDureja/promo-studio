@@ -8,7 +8,7 @@ say() { echo ""; echo "== $1"; }
 [ "$(uname)" = "Darwin" ] || fail "Ye setup sirf Mac ke liye hai."
 
 say "1/6 Zaroori programs"
-command -v brew >/dev/null || fail "Homebrew nahi mila. Guide ka Step 2 pehle karo."
+command -v brew >/dev/null || fail "Homebrew nahi mila. Guide ka Step 1 pehle karo."
 for pair in "node:node" "ffmpeg:ffmpeg" "git:git"; do
   cmd="${pair%%:*}"; pkg="${pair##*:}"
   if command -v "$cmd" >/dev/null; then echo "$cmd hai"; else brew install "$pkg" || fail "$pkg install nahi hua"; fi
