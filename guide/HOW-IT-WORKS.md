@@ -26,7 +26,7 @@ Claude khud video nahi banata. Wo skill ke niyam padhta hai, ek chhoti json file
 | carousel | `formats/carousel/render.mjs` | `slides.json` | HTML slide, Chrome screenshot, PNG |
 | poster, story, thumbnail | `formats/carousel/render-post.mjs` | `posts.json` | wahi tareeka |
 | app promo | `formats/app-promo/render.mjs` | `promo.json` | FFmpeg se frames nikale, Chrome mein layout aur animation, frame screenshot, FFmpeg se video aur audio |
-| faceless explainer | `formats/faceless-explainer/{vo,captions,build}.mjs` | `storyboard.json` | Sarvam voice, Groq se word timing, FFmpeg se clips, canvas se labels aur captions |
+| faceless explainer | `formats/faceless-explainer/{vo,captions,build}.mjs` | `storyboard.json` | YourVoic voice, Groq se word timing, FFmpeg se clips, canvas se labels aur captions |
 | bar chart | `.../chart.mjs` | `chart.json` | canvas se frames, FFmpeg. Source ke bina chart nahi banta |
 | transition | `.../transition.mjs` | `transition.json` | photos crossfade |
 | split screen, phone frame | `.../splitstory.mjs` | `splitstory.json` | face video aur story media |
@@ -52,7 +52,7 @@ HeyGen ka open source (Apache 2.0) tool: HTML aur CSS se animated video. Ye kit 
 |---|---|---|
 | Claude | har kaam | aapki baat aur jo files Claude padhta hai |
 | Groq (whisper-large-v3) | captions, clip padhna | sirf audio |
-| Sarvam | voiceover | sirf script ka text |
+| YourVoic | voiceover | sirf script ka text |
 | Gemini API (`tools/generate.mjs`) | image ya clip, aapke haan ke baad | prompt, aur reference image agar di ho |
 | Flow | aap khud use karte ho | jo aap wahan daalo |
 

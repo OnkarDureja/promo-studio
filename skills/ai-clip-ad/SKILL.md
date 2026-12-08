@@ -22,6 +22,6 @@ Steps:
 3. **Character sheet prompt** (once per character, for Nano Banana): fixed look in plain words (age range, clothes in 2 colors from the brand kit, simple flat-illustration or semi-real style, plain background, front + side + 3/4 view). The user saves the result in `raw\character\`. Every later prompt starts with: "Same character as the reference image" and repeats the fixed look line.
 4. **Clip prompts**, one per scene: what is shown, camera (static or slow push-in), 6 to 8 seconds, same style line, no text, vertical 9:16. Number them `clip1` to `clipN` so file names match scenes. Give the whole pack as one message the user can paste into Flow one by one.
 5. The user drops the finished clips in `raw\` named `clip1.mp4`... Check the count and length of each (`ffprobe`); say which scene is missing.
-6. **Build** with the `faceless-explainer` skill: storyboard from the approved script, clips from `raw\`, voice (Sarvam or the user's own, see the brand kit), captions, labels, end card. Same `-r2` rule for changes.
+6. **Build** with the `faceless-explainer` skill: storyboard from the approved script, clips from `raw\`, voice (YourVoic or the user's own, see the brand kit), captions, labels, end card. Same `-r2` rule for changes.
 7. Then `/post-ready`.
 Limits for now: no automatic lip-sync talking avatar of the user. If the user wants his face to talk, use a real face reel (`/reel`) or `split-story`, and log the wish in `wishlist\wishes.md`.

@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // One command that proves this machine can run the studio: tools, keys and a real render of every maker.
 // Output goes to <Promo Studio>/_test/demo-check-<time>/ (never inside _engine).
-// Usage: node demo-check.mjs [--offline]   (--offline: no Sarvam, no Groq, no Chrome; for development only)
+// Usage: node demo-check.mjs [--offline]   (--offline: no TTS, no Groq, no Chrome; for development only)
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -87,7 +87,7 @@ await check('Node packages', async () => {
 });
 
 if (OFFLINE) skip('API keys', 'offline');
-else await check('API keys (.secrets.env)', () => { lib.secret('SARVAM_API_KEY'); lib.secret('GROQ_API_KEY'); return 'both present'; });
+else await check('API keys (.secrets.env)', () => { lib.secret('YOURVOIC_API_KEY'); lib.secret('GROQ_API_KEY'); return 'both present'; });
 
 // ---------- carousel and poster, every brand ----------
 const brands = fs.readdirSync(path.join(ENGINE, 'brands')).filter((b) => !b.startsWith('_') && fs.existsSync(path.join(ENGINE, 'brands', b, 'kit', 'brand.json')));
@@ -146,7 +146,7 @@ const story = {
 };
 const fl = project('faceless', { 'storyboard.json': story });
 let voiceFile = null;
-await check(OFFLINE ? 'Faceless video (offline tone voice)' : 'Faceless video (Sarvam voice + Groq captions)', () => {
+await check(OFFLINE ? 'Faceless video (offline tone voice)' : 'Faceless video (brand voice + Groq captions)', () => {
   testClip(path.join(fl, 'raw', 'a.mp4'), 7);
   const args = [fl, '--brand', 'demo-app'];
   if (OFFLINE) {
@@ -167,7 +167,7 @@ await check(OFFLINE ? 'Faceless video (offline tone voice)' : 'Faceless video (S
 // ---------- voice variants ----------
 for (const name of ['hi_male', 'en_female', 'en_male']) {
   if (OFFLINE) { skip(`Voice ${name}`, 'offline'); continue; }
-  await check(`Voice ${name} (live Sarvam)`, async () => {
+  await check(`Voice ${name} (live)`, async () => {
     const P = lib.loadProject([fl, '--brand', 'demo-app', '--voice', name]);
     const out = path.join(OUT, `voice-${name}.wav`);
     await lib.synth(name.startsWith('en') ? 'This is only a voice test for the studio.' : 'यह सिर्फ आवाज़ का टेस्ट है।', out, P.voice);

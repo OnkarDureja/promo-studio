@@ -1,4 +1,4 @@
-// Shared helpers for the faceless-explainer format: paths, secrets, ffmpeg, brand kit, Sarvam TTS.
+// Shared helpers for the faceless-explainer format: paths, secrets, ffmpeg, brand kit, TTS (YourVoic or Sarvam).
 import { spawnSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -101,14 +101,33 @@ export function logoFile(P) {
   return fs.existsSync(p) ? p : null;
 }
 
+// Voice comes from the brand's voice.json: "provider": "yourvoic" (default) or "sarvam".
 export async function synth(text, out, voice, pace) {
+  const clean = text.replace(/\s+/g, ' ').trim();
+  if ((voice.provider || 'yourvoic') === 'sarvam') return sarvam(clean, out, voice, pace);
+  const test = process.env.YOURVOIC_BASE;
+  const base = test && /^http:\/\/127\.0\.0\.1:\d+$/.test(test) ? test : 'https://yourvoic.com';
+  const res = await fetch(`${base}/api/v1/tts/generate`, {
+    method: 'POST',
+    headers: { 'X-API-Key': secret('YOURVOIC_API_KEY'), 'Content-Type': 'application/json' },
+    body: JSON.stringify({ text: clean, voice: voice.voice, language: voice.language, model: voice.model, speed: pace || voice.pace || 1.0, output_format: 'wav' }),
+  });
+  const type = res.headers.get('content-type') || '';
+  if (!res.ok || type.includes('json')) throw new Error(`YourVoic TTS failed: HTTP ${res.status} ${(await res.text()).slice(0, 500)}`);
+  const tmp = `${out}.download`;
+  fs.writeFileSync(tmp, Buffer.from(await res.arrayBuffer()));
+  ff(['-i', tmp, '-ar', 24000, '-ac', 1, out]); // always a real wav, whatever came back
+  fs.rmSync(tmp);
+}
+
+async function sarvam(text, out, voice, pace) {
   const v = { ...voice };
   delete v.provider;
   if (pace) v.pace = pace;
   const res = await fetch('https://api.sarvam.ai/text-to-speech', {
     method: 'POST',
     headers: { 'api-subscription-key': secret('SARVAM_API_KEY'), 'Content-Type': 'application/json' },
-    body: JSON.stringify({ ...v, text: text.replace(/\s+/g, ' ').trim() }),
+    body: JSON.stringify({ ...v, text }),
   });
   if (!res.ok) throw new Error(`Sarvam TTS failed: HTTP ${res.status} ${(await res.text()).slice(0, 500)}`);
   const data = await res.json();

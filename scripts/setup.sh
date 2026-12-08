@@ -36,7 +36,7 @@ npx --yes skills add heygen-com/hyperframes || echo "HyperFrames abhi install na
 
 say "6/6 Keys ki file"
 if [ ! -f "$STUDIO/.secrets.env" ]; then
-  printf 'GROQ_API_KEY=\nSARVAM_API_KEY=\nGEMINI_API_KEY=\n' > "$STUDIO/.secrets.env"
+  printf 'GROQ_API_KEY=\nYOURVOIC_API_KEY=\nGEMINI_API_KEY=\n' > "$STUDIO/.secrets.env"
   chmod 600 "$STUDIO/.secrets.env"
   echo "Khaali file ban gayi: $STUDIO/.secrets.env"
 else

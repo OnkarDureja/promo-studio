@@ -13,7 +13,7 @@ Setup mein lagbhag 45 se 60 minute lagte hain, zyada tar download ka time. Har s
 | Admin access | programs install karne ke liye. Company Mac ho to IT se pehle poochho | |
 | Google Chrome | image aur video banane ke liye | free |
 | Groq account | awaaz ko text mein badalna (captions) | free plan hai, limit ke saath |
-| Sarvam account | Hindi aur Indian English voiceover | kuch free credits, uske baad paid |
+| YourVoic account | Hindi aur Indian English voiceover | kuch free credits, uske baad paid |
 | Gemini API key, billing on (optional) | Claude khud AI images aur clips banaye | har generation par paisa |
 | Google Flow (optional) | mehnge ya mushkil clips haath se banana | alag subscription |
 
@@ -83,10 +83,11 @@ Kahin `RUKA:` dikhe to usi line mein likha hai kya karna hai. Theek karke wahi c
 2. **Create API Key** dabao, koi bhi naam do.
 3. Key copy karo. Ye ek hi baar dikhti hai.
 
-**Sarvam**
+**YourVoic** (voiceover)
 
-1. dashboard.sarvam.ai kholo, account banao.
-2. API key banao aur copy karo.
+1. yourvoic.com par account banao.
+2. Dashboard se API key banao aur copy karo.
+3. Apne plan mein dekh lo ki banayi hui awaaz ads mein use karne ki ijazat hai.
 
 **Gemini (optional)**
 
@@ -104,7 +105,7 @@ File khulegi. `=` ke turant baad apni key paste karo, beech mein space nahi:
 
 ```
 GROQ_API_KEY=yahan_groq_wali_key
-SARVAM_API_KEY=yahan_sarvam_wali_key
+YOURVOIC_API_KEY=yahan_yourvoic_wali_key
 GEMINI_API_KEY=yahan_gemini_wali_key
 ```
 
@@ -261,9 +262,9 @@ Ye package abhi kisi dusre Mac par install karke nahi dekha gaya. Pehli baar set
 | Clone par `Authentication failed` ya `not found` | repo private ho gaya hai ya link galat hai, kit dene wale se poochho |
 | Clone par timeout | office network GitHub rok raha ho sakta hai, IT se poochho |
 | `command not found: node` | Step 4 dobara chalao |
-| `GROQ_API_KEY missing` ya `SARVAM_API_KEY missing` | Step 5. `=` ke baad key hai? File save hui? |
-| `Sarvam TTS failed: HTTP 401` ya `403` | key galat hai, nayi banao |
-| `Sarvam TTS failed` voice ya model ke naam par | Claude se bolo: "voice.json mein available speaker lagao" |
+| `GROQ_API_KEY missing` ya `YOURVOIC_API_KEY missing` | Step 5. `=` ke baad key hai? File save hui? |
+| `YourVoic TTS failed: HTTP 401` ya `403` | key galat hai, nayi banao |
+| `YourVoic TTS failed` voice ya model ke naam par | Claude se bolo: "voice.json mein available speaker lagao" |
 | `Google Chrome not found` | Step 3 |
 | `/studio` Claude mein nahi dikh raha | Claude band karke kholo. Folder `Promo Studio` hi chuna hai? |
 | `Already exists, will not overwrite` | theek hai, Claude se bolo naya version banao |

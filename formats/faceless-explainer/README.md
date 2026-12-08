@@ -10,14 +10,14 @@ Raw clips + script in, 1080x1920 reel out, with labels, running captions, brand 
   build-v6/         work files (auto)
   exports/          final video (auto, name ends _v6.mp4)
 ```
-Keys: `<Promo Studio>/.secrets.env` with `SARVAM_API_KEY=` and `GROQ_API_KEY=`. Never inside `_engine`.
+Keys: `<Promo Studio>/.secrets.env` with `YOURVOIC_API_KEY=` and `GROQ_API_KEY=`. Never inside `_engine`.
 
 ## One-time setup (each machine)
 `npm install` inside this folder (installs @napi-rs/canvas, which draws labels and captions; no libass/drawtext needed in FFmpeg).
 
 ## Run (3 steps)
 ```
-node vo.mjs "<project>" --brand demo-app          # voiceover (Sarvam). --reuse-old-vo to copy old build/vo*.wav
+node vo.mjs "<project>" --brand demo-app          # voiceover. --reuse-old-vo to copy old build/vo*.wav
 node captions.mjs "<project>" --brand demo-app    # word timings (Groq whisper)
 node build.mjs "<project>" --brand demo-app       # render. --no-captions to skip captions
 ```

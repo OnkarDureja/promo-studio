@@ -5,11 +5,11 @@ description: Make a no-face explainer reel (AI clips + Hindi voiceover + labels 
 
 # Faceless explainer reel
 
-Output: 1080x1920 reel, Sarvam brand voice, word-by-word captions, brand colors, end card with logo, loudness -14 LUFS.
+Output: 1080x1920 reel, brand voice (YourVoic), word-by-word captions, brand colors, end card with logo, loudness -14 LUFS.
 
 ## Where things are
 - Engine: the `_engine` folder inside the Promo Studio folder. Format code: `_engine/formats/faceless-explainer/`. Brand kits: `_engine/brands/<brand>/kit/`.
-- Keys: `<Promo Studio>/.secrets.env` (SARVAM_API_KEY, GROQ_API_KEY). Never print, copy or commit this file.
+- Keys: `<Promo Studio>/.secrets.env` (YOURVOIC_API_KEY, GROQ_API_KEY). Never print, copy or commit this file.
 - Each reel is its own project folder (NOT inside `_engine`), made by /studio: `<owner>/projects/<YYYY-MM-DD>-<slug>/` with `storyboard.json`, `raw/` (clips), `brief.md`; the tools create `build-v6/` and `exports/`.
 - `--brand` is the kit id: the `Kit id:` line in the owner's `brand/brand.md` (for example `demo-app`).
 - First time on a machine: run `npm install` inside the format folder.

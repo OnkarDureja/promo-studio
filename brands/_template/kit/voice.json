@@ -1,24 +1,24 @@
 {
-  "provider": "sarvam",
-  "speaker": "ishita_hi_edtech",
-  "model": "bulbul:v4-flash",
+  "provider": "yourvoic",
+  "voice": "Priya",
+  "language": "hi",
+  "model": "aura-prime",
   "target_language_code": "hi-IN",
-  "speech_sample_rate": 24000,
   "pace": 1.0,
   "variants": {
     "hi_male": {
-      "speaker": "shubh",
-      "model": "bulbul:v3",
-      "target_language_code": "hi-IN"
+      "voice": "Rahul"
     },
     "en_female": {
-      "speaker": "ishita",
-      "model": "bulbul:v3",
+      "voice": "Aanya",
+      "language": "en-IN",
+      "model": "rapid-flash",
       "target_language_code": "en-IN"
     },
     "en_male": {
-      "speaker": "shubh",
-      "model": "bulbul:v3",
+      "voice": "Aryan",
+      "language": "en-IN",
+      "model": "rapid-flash",
       "target_language_code": "en-IN"
     }
   }

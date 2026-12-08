@@ -10,7 +10,7 @@ Setup: Mac, Claude Pro plan, HyperFrames + FFmpeg (video), Groq (transcription, 
 | App ka promo ad (presenter, splash, app screen, end card) | /app-promo | Screen recording aur icon chahiye. Max 15 se 30 sec rakho |
 | Image ya chhoti clip Gemini se banana | /generate | Paid Gemini key chahiye. Pehle kharcha dikhta hai, haan ke baad banta hai. Limit ke upar haath se |
 | Kuch bhi banana ho, bas bolo kya chahiye | /studio | Brand pehchanta hai, script likhta hai, sahi tool chalata hai, badlav bhi karta hai. Ek saath kai videos ya ek idea ke kai formats bhi |
-| Bina face ki explainer reel (voiceover, labels, running captions, end card) | /faceless-explainer | Clips the user Flow se banate hain, awaaz Sarvam se. Render ke time Chrome aur WhatsApp band rakho |
+| Bina face ki explainer reel (voiceover, labels, running captions, end card) | /faceless-explainer | Clips the user Flow se banate hain, awaaz YourVoic se. Render ke time Chrome aur WhatsApp band rakho |
 | Carousel (6 slides plus caption) | /carousel | Brand ke rang, logo, fonts apne aap. Har number ka source zaroori |
 | Ek image: post, story, poster, event ya webinar creative, thumbnail | /poster | 5 tarah ke layout aur 5 size. Photo the user khud dein |
 | Mahine ka content calendar (kya, kab, kaunsa format, hook line) | /plan-month | Roz ka kaam: /plan-month aaj. CSV Excel mein khulta hai |

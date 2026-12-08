@@ -10,7 +10,7 @@ const P = loadProject(process.argv.slice(2));
 const scenes = P.sb.scenes;
 
 if (P.opt['reuse-old-vo']) {
-  // Acceptance test: reuse the wavs from the old Python build, no Sarvam cost.
+  // Acceptance test: reuse the wavs from the old Python build, no TTS cost.
   for (const s of scenes) {
     const src = path.join(P.dir, 'build', `vo${s.id}.wav`);
     if (!fs.existsSync(src)) throw new Error(`Old voiceover missing: ${src}`);

@@ -10,7 +10,7 @@ for c in brew node npm ffmpeg ffprobe; do
   if [ -n "$p" ]; then echo "5 $c: $("$p" $f 2>&1 | head -1)  [$p]"; else echo "5 $c: nahi"; fi
 done
 for a in "Google Chrome" Claude; do [ -d "/Applications/$a.app" ] && echo "6 $a: haan" || echo "6 $a: nahi"; done
-for u in github.com api.groq.com api.sarvam.ai generativelanguage.googleapis.com; do
+for u in github.com api.groq.com yourvoic.com generativelanguage.googleapis.com; do
   code=$(curl -s -o /dev/null -m 10 -w "%{http_code}" https://$u); [ "$code" = 000 ] && echo "7 $u: BLOCKED" || echo "7 $u: khula"
 done
 [ -e "$HOME/Promo Studio" ] && echo "8 Promo Studio folder: PEHLE SE HAI" || echo "8 Promo Studio folder: nahi"

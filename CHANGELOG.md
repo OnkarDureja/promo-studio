@@ -2,3 +2,4 @@
 - 2026-12-08: 1.1 GitHub updates (update.sh), Gemini generation with spending limits, how-it-works guide.
 - 2026-12-08: 1.1.1 simpler install, no GitHub key needed.
 - 2026-12-08: 1.1.2 check-mac.sh (read-only check before setup).
+- 2026-12-08: 1.2 voiceover through YourVoic (Sarvam still works with provider "sarvam").
