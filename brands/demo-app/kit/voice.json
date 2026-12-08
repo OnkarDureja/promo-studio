@@ -1,0 +1,25 @@
+{
+  "provider": "sarvam",
+  "speaker": "ishita_hi_edtech",
+  "model": "bulbul:v4-flash",
+  "target_language_code": "hi-IN",
+  "speech_sample_rate": 24000,
+  "pace": 1.0,
+  "variants": {
+    "hi_male": {
+      "speaker": "shubh",
+      "model": "bulbul:v3",
+      "target_language_code": "hi-IN"
+    },
+    "en_female": {
+      "speaker": "ishita",
+      "model": "bulbul:v3",
+      "target_language_code": "en-IN"
+    },
+    "en_male": {
+      "speaker": "shubh",
+      "model": "bulbul:v3",
+      "target_language_code": "en-IN"
+    }
+  }
+}

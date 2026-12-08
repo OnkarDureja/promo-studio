@@ -1,0 +1,7 @@
+{"brand":"demo-app","slug":"sample-carousel","handle":"@demoapp","slides":[
+{"type":"cover","kicker":"Sample","title":"App install karne se pehle kya dekhein?","sub":"Ye sirf test ke liye hai"},
+{"type":"point","n":1,"title":"Screenshots dekho","body":"Pata chalta hai app andar se kaisi dikhti hai."},
+{"type":"point","n":2,"title":"Permissions padho","body":"App jo maang rahi hai, kya uski zaroorat hai?"},
+{"type":"list","title":"Check karo:","items":["Naya update kab aaya","Developer kaun hai","Price pehle se likha hai"]},
+{"type":"quote","text":"Pehle try karo, phir faisla lo.","by":"Demo App"},
+{"type":"cta","title":"Demo App try karo","sub":"Sample slide","action":"Install now"}]}

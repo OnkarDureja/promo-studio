@@ -1,0 +1,22 @@
+{
+  "name": "{{NAME}}",
+  "full_name": "{{FULL_NAME}}",
+  "tagline": "{{TAGLINE}}",
+  "handle": "{{HANDLE}}",
+  "colors": {
+    "primary": "{{PRIMARY}}",
+    "secondary": "{{SECONDARY}}",
+    "accent": "{{ACCENT}}",
+    "dark": "{{DARK}}",
+    "light": "{{LIGHT}}",
+    "text_on_dark": "#FFFFFF"
+  },
+  "fonts": {
+    "heading": "TO_ADD",
+    "body": "TO_ADD",
+    "hindi": "TO_ADD"
+  },
+  "logo": "logo/TO_ADD.png",
+  "studio_folder": "{{STUDIO_FOLDER}}",
+  "status": "placeholder: fill every {{...}}; use the fallback colors from brand.md when the user has none"
+}

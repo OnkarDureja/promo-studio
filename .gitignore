@@ -1,0 +1,16 @@
+# Media and per-machine data never sync
+raw/
+work/
+exports/
+build/
+*.mp4
+*.mov
+*.wav
+*.mp3
+.env
+*.env
+.DS_Store
+Thumbs.db
+node_modules/
+
+_usage/

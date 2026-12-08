@@ -1,0 +1,8 @@
+{
+  "name": "studio-format-carousel",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "puppeteer-core": "^26.0.0"
+  }
+}

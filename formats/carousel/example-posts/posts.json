@@ -1,0 +1,7 @@
+{"brand":"demo-app","slug":"poster-samples","handle":"@demoapp","posts":[
+{"type":"headline","size":"portrait","kicker":"Sample","title":"Install se pehle *try* karna chahoge?","sub":"Ye sirf test ke liye hai","action":"Poora post padho"},
+{"type":"stat","size":"square","number":"3","label":"step mein *sample* flow poora","source":"sample data, test only"},
+{"type":"quote","size":"story","light":true,"text":"Pehle *dekho*, phir faisla lo.","by":"Demo App"},
+{"type":"announce","size":"portrait","kicker":"Naya update","title":"Demo App ka *naya* version","lines":["Sample line ek","Sample line do","Sample line teen"],"action":"Install now"},
+{"type":"thumb","size":"thumbnail","tag":"Demo","title":"Try *before* buy?"}
+]}

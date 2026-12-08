@@ -1,0 +1,22 @@
+{
+  "name": "Demo App",
+  "full_name": "Demo App",
+  "tagline": "sample brand",
+  "handle": "demoapp",
+  "colors": {
+    "primary": "#7C4DFF",
+    "secondary": "#4A2FBD",
+    "accent": "#C8F31D",
+    "dark": "#140F24",
+    "light": "#F2EEE6",
+    "text_on_dark": "#FFFFFF"
+  },
+  "fonts": {
+    "heading": "TO_ADD",
+    "body": "TO_ADD",
+    "hindi": "TO_ADD"
+  },
+  "logo": "logo/TO_ADD.png",
+  "studio_folder": "01 Demo App",
+  "status": "sample brand for testing"
+}
